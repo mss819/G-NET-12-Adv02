@@ -56,6 +56,25 @@ namespace G_NET_12_Adv02
             }
             return transformedProducts;
         }
+        // Example of a function to filter products using a Predicate delegate
+        public List<Product_Model> FilterProducts(List<Product_Model> Products, Predicate<Product_Model> Filter)
+        {
+            List<Product_Model> filteredProducts = new();
+            foreach (var item in Products)
+            {
+                if (Filter(item))
+                {
+                    filteredProducts.Add(item);
+                }
+            }
+            return filteredProducts;
+        }
 
+        public static void howMuch(Product_Model product)
+        {
+            if (product.stock < 20)
+            {
+            }
+        }
     }
 }

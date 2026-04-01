@@ -100,6 +100,19 @@
 
             #endregion
 
+            #region Task 3
+
+
+            //Processes process = new Processes();
+            //Console.WriteLine("-- Low-Stock Alert --");
+            //List<Product_Model> LowStock = process.FilterProducts(catalog, product => product.stock < 20);
+            //foreach (var item in LowStock)
+            //{
+            //    Console.WriteLine($"[LOW STOCK] {item.Name}: Only {item.stock} Left!");
+            //}
+
+            #endregion
+
         }
     }
 }
