@@ -78,6 +78,28 @@
 
             #endregion
 
+            #region Task 2.2
+
+
+            //Processes process = new Processes();
+            //Console.WriteLine("--- Summary List ---");
+            //List<string> SummaryList = process.TransformProducts(catalog, product => $"{product.Name} - {product.Price}");
+            //foreach (var item in SummaryList)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            //Console.WriteLine();
+            //Console.WriteLine("-----------------------------------------------------------------------------");
+            //Console.WriteLine("--- Price Labels ---");
+            //List<string> PriceLabels = process.TransformProducts(catalog, product => product.Price > 100 ? "Expensive!" : "Affordable");
+            //for (int i = 0; i < catalog.Count; i++)
+            //{
+            //    Console.WriteLine($"{catalog[i].Name}: {PriceLabels[i]}");
+            //}
+
+
+            #endregion
+
         }
     }
 }

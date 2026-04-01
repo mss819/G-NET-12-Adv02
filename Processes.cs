@@ -46,5 +46,16 @@ namespace G_NET_12_Adv02
             }
         }
         //-----------------------------------------------------------------------
+        // Example of a function to transform product data
+        public List<T> TransformProducts<T>(List<Product_Model> products, Func<Product_Model, T> transformer)
+        {
+            List<T> transformedProducts = new();
+            foreach (var item in products)
+            {
+                transformedProducts.Add(transformer(item));
+            }
+            return transformedProducts;
+        }
+
     }
 }
