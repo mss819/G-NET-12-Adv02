@@ -37,5 +37,14 @@ namespace G_NET_12_Adv02
             return product.Category == "Clothes" && product.Price < 100;
         }
         //-----------------------------------------------------------------------
+        // Example of an action to print product details
+        public void PrintReport(List<Product_Model> products, Action<Product_Model> action)
+        {
+            foreach (var item in products)
+            {
+                action(item);
+            }
+        }
+        //-----------------------------------------------------------------------
     }
 }

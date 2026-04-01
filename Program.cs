@@ -64,6 +64,20 @@
             //Console.WriteLine("----------------------------------------------------------"); 
             #endregion
 
+            #region Task2.1
+
+            //Processes process = new Processes();
+            //Console.WriteLine("--- Short Report ---");
+            //process.PrintReport(catalog, Product => Console.WriteLine($"{Product.Name} - {Product.Price}$"));
+            //Console.WriteLine();
+            //Console.WriteLine("----------------------------------------------------------------------------------");
+            //Console.WriteLine("--- Detailed Report ---");
+            //process.PrintReport(catalog, Product => Console.WriteLine($" [{Product.Category}] {Product.Name} | Price:{Product.Price}$ | Stock:{Product.stock}"));
+
+
+
+            #endregion
+
         }
     }
 }
